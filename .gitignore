@@ -3,3 +3,5 @@ obj/
 publish/
 *.user
 .vs/
+/ClaudeGo.exe
+/ClaudeLauncher.ini
